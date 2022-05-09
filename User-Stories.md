@@ -1,1 +1,22 @@
-User stories
+## User authentication 
+* As an unauthorized and unregistered user, I would like to be able to create an account in order to use the full functionality of the website.
+* As a registered but unauthorized user, I would like to be able to sign into my account in order to use the full functionality of the website.
+* As an authorized and registered user, I would like to be able to log out of my account.
+
+## Product Listings (CRUD)
+* As a user, I would like to be able to see and navigate through the products displayed on the webpage and I would like to be able to click each individual product and see the details of it.
+* I would also want to be able to upload my own items that are available to be purchased and have them displayed for other users to see.
+* If there are problems with my listings, I would like to be able to edit or delete specific listings at my own convenience. 
+
+## Feedback / Reviews (CRUD)
+* As I navigate to a sellers page, I would like to be able to see the reviews that previous customers have left of the seller.
+* I would also like to be able to access a form that would allow me to post my own review of the seller.
+* If there are problems with the review, I would like to be able to edit or delete it.
+
+## Categories / Tags (BONUS)
+* I would like to be able to browse products based on a certain category (ex. jackets, pants, shirts, etc.) 
+* When creating my product listing I would also like to be able to add those categories to my product before submitting.
+
+## Search Bar (BONUS)
+* I would like to be able to search for specific products within the search bar by both the category and the name of the item.
+* The search should then display all items that correspond with the item that I am searching for
