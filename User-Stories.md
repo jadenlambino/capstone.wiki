@@ -13,6 +13,10 @@
 * (C) I would also like to be able to access a form that would allow me to post my own review of the seller.
 * (U,D) If there are problems with the review, I would like to be able to edit or delete it.
 
+## Purchase Page
+* (R) I would like to be able to see items that I have previously purchased inside of my transactions page on my user profile
+* (C) I would like to be able to purchase singular items as I am navigating through the listings of the website. Once the purchase goes through, the item should be removed from the listings.
+
 ## Categories / Tags (BONUS)
 * I would like to be able to browse products based on a certain category (ex. jackets, pants, shirts, etc.) 
 * When creating my product listing I would also like to be able to add those categories to my product before submitting.
