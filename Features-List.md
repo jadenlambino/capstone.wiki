@@ -1,6 +1,6 @@
 ## User Authentication
 ## Product Listings (CRUD)
 ## Feedback / Reviews (CRUD)
-## Shopping Cart
+## Purchase Page
 ## Categories / Tags
 ## Search Feature
